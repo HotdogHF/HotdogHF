@@ -1,9 +1,9 @@
 <div align="center">
 
  <p>
-  <img src="Ada" />
-  <img src="Python" />
-  <img src="Linux" />
+  <text src="Ada" />
+  <text src="Python" />
+  <text src="Linux" />
 </p>
 
 
