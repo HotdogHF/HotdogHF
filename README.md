@@ -1,10 +1,5 @@
 <div align="center">
-
- <p>
-  <text src=alt="Ada" />
-  <text src=alt="Python" />
-  <text src=alt="Linux" />
-</p>
-
-
+  <p>
+    <b>Ada</b> | <b>Python</b> | <b>Linux</b>
+  </p>
 </div>
