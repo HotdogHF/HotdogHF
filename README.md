@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**HotdogHF/HotdogHF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <h1>Hey There! 👋</h1>
 
-Here are some ideas to get you started:
+  <p>
+    Hi! I'm a developer working with Ada, Python, and Linux.
+  </p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <!-- Иконки технологий -->
+ <p>
+  <img src="https://shields.io" alt="Ada" />
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+</p>
+
+
+</div>
