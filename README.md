@@ -2,10 +2,6 @@
 
   <h1>Hey There! 👋</h1>
 
-  <p>
-    Hi! I'm a developer working with Ada, Python, and Linux.
-  </p>
-
   <!-- Иконки технологий -->
  <p>
   <img src="https://shields.io" alt="Ada" />
